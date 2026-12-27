@@ -405,7 +405,7 @@ startMusic();
         p_date: date, p_checkout: type==="ecolodge" ? ($("out").value || null) : null }});
       if(seq !== availSeq) return;
       if(count > 0){ box.className="avail warn"; box.textContent="⚠ May "+count+" ka pending/confirmed request para sa "+(unitName||RATES[type].label)+" ana nga date. Pwede gihapon ka mo-send — ang resort ang mo-confirm sa availability."; }
-      else { box.className="avail ok"; box.textContent="✔ Available pa ana nga date — walay laing booking request para ana. Ang resort gihapon ang mo-confirm."; }
+      else { box.className="avail ok"; box.textContent="✔ Available pa ana nga date. Walay laing booking request para ana. Ang resort gihapon ang mo-confirm."; }
     }catch(e){ if(seq===availSeq){ box.className="avail ok"; box.textContent="✔ Final availability is confirmed by the resort after you send your request."; } }
   }
   ["date","out","unit","qty"].forEach(id => $(id).addEventListener("input", avail));
